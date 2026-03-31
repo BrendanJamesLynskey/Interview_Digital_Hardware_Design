@@ -1,0 +1,86 @@
+# Compiled and generated files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Build directories
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+
+# Log files
+*.log
+*.txt~
+debug.log
+
+# Generated documentation
+*.pdf
+*.html
+_build/
+site/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.temp/
+tmp/
+
+# EDA tool generated files
+*.vcd
+*.wdb
+*.fsdb
+*.vvp
+*.ivl
+work/
+xwork/
+
+# Synthesis and simulation artifacts
+*.bit
+*.bin
+*.edn
+*.rpt
+*.par
+*.map
+*.jed
+*.xdl
+.Xil/
+.vivado/
+*.ise/
+
+# Documentation build files
+docs/_build/
+docs/.sphinx/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+.directory
+
+# Project-specific
+.cache/
+.pytest_cache/
+node_modules/
+package-lock.json
+yarn.lock
+
